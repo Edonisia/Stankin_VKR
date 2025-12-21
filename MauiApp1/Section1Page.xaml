@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.Section1Page"
+             Title="Раздел 1: Введение и основные понятия">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20" Padding="20">
+
+            <!-- Заголовок раздела -->
+            <Label Text="Раздел 1: Введение и основные понятия"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#2C3E50"
+                   Margin="0,0,0,10" />
+
+            <!-- Прогресс раздела -->
+            <Frame CornerRadius="10"
+                   Padding="15"
+                   BackgroundColor="#F8F9FA"
+                   HasShadow="True">
+                <HorizontalStackLayout Spacing="15">
+                    <Label Text="Прогресс раздела:"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           VerticalOptions="Center" />
+                    <ProgressBar Progress="0.2"
+                                 WidthRequest="200"
+                                 HeightRequest="8"
+                                 VerticalOptions="Center"
+                                 ProgressColor="#3498DB" />
+                    <Label Text="20%"
+                           FontSize="14"
+                           TextColor="#3498DB"
+                           FontAttributes="Bold"
+                           VerticalOptions="Center" />
+                </HorizontalStackLayout>
+            </Frame>
+
+            <!-- Теоретический контент -->
+            <Frame CornerRadius="15"
+                   Padding="20"
+                   BackgroundColor="White"
+                   HasShadow="True">
+                <VerticalStackLayout Spacing="15">
+
+                    <!-- Основная теория -->
+                    <Label Text="1.1 Основные определения"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#2C3E50" />
+
+                    <Label Text="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+                           FontSize="16"
+                           LineBreakMode="WordWrap" />
+
+                    <Label Text="Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+                           FontSize="16"
+                           LineBreakMode="WordWrap" />
+
+                    <!-- Важные моменты -->
+                    <Frame CornerRadius="10"
+                           Padding="15"
+                           BackgroundColor="#E8F4FD"
+                           BorderColor="#3498DB"
+                           HasShadow="False"
+                           Margin="0,10,0,0">
+                        <VerticalStackLayout Spacing="10">
+                            <Label Text="Ключевые моменты:"
+                                   FontSize="16"
+                                   FontAttributes="Bold"
+                                   TextColor="#2980B9" />
+                            <Label Text="• Первый важный аспект теории"
+                                   FontSize="14" />
+                            <Label Text="• Второй ключевой элемент"
+                                   FontSize="14" />
+                            <Label Text="• Третий основной принцип"
+                                   FontSize="14" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <!-- Дополнительная информация -->
+                    <Label Text="1.2 Дополнительные сведения"
+                           FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#2C3E50"
+                           Margin="0,20,0,0" />
+
+                    <Label Text="Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo."
+                           FontSize="16"
+                           LineBreakMode="WordWrap" />
+
+                    <Label Text="Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet."
+                           FontSize="16"
+                           LineBreakMode="WordWrap" />
+
+                    <!-- Пример -->
+                    <Frame CornerRadius="10"
+                           Padding="15"
+                           BackgroundColor="#F0F7F0"
+                           BorderColor="#27AE60"
+                           HasShadow="False"
+                           Margin="0,10,0,0">
+                        <VerticalStackLayout Spacing="10">
+                            <Label Text="Пример:"
+                                   FontSize="16"
+                                   FontAttributes="Bold"
+                                   TextColor="#27AE60" />
+                            <Label Text="Рассмотрим конкретный пример применения теории на практике. Например, когда мы применяем эти принципы в реальной ситуации, мы получаем следующие результаты..."
+                                   FontSize="14"
+                                   LineBreakMode="WordWrap" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Навигационные кнопки -->
+            <Grid ColumnDefinitions="*, *"
+                  ColumnSpacing="15"
+                  Margin="0,20,0,0">
+
+                <Button Text="← Назад"
+                        Grid.Column="0"
+                        HeightRequest="50"
+                        CornerRadius="10"
+                        BackgroundColor="#95A5A6"
+                        TextColor="White"
+                        FontSize="16"
+                        Clicked="OnBackButtonClicked" />
+
+                <Button Text="Далее →"
+                        Grid.Column="1"
+                        HeightRequest="50"
+                        CornerRadius="10"
+                        BackgroundColor="#3498DB"
+                        TextColor="White"
+                        FontSize="16"
+                        Clicked="OnNextButtonClicked" />
+
+            </Grid>
+
+            <!-- Дополнительные материалы -->
+            <Frame CornerRadius="10"
+                   Padding="15"
+                   BackgroundColor="#FFF8E1"
+                   HasShadow="True"
+                   Margin="0,20,0,0">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Дополнительные материалы:"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#F39C12" />
+
+                    <Button Text="📖 Открыть дополнительные ресурсы"
+                            HeightRequest="40"
+                            CornerRadius="8"
+                            BackgroundColor="#F39C12"
+                            TextColor="White"
+                            FontSize="14"
+                            Margin="0,5,0,0"
+                            Clicked="OnResourcesButtonClicked" />
+
+                    <Button Text="🎬 Видео-материалы"
+                            HeightRequest="40"
+                            CornerRadius="8"
+                            BackgroundColor="#E67E22"
+                            TextColor="White"
+                            FontSize="14"
+                            Margin="0,5,0,0"
+                            Clicked="OnVideoButtonClicked" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!-- Индикатор завершения -->
+            <Frame CornerRadius="10"
+                   Padding="15"
+                   BackgroundColor="#F5F5F5"
+                   HasShadow="False"
+                   Margin="0,20,0,20">
+                <HorizontalStackLayout Spacing="10">
+                    <CheckBox Color="#3498DB"
+                              VerticalOptions="Center" />
+                    <Label Text="Отметить раздел как пройденный"
+                           FontSize="14"
+                           VerticalOptions="Center"
+                           TextColor="#7F8C8D" />
+                </HorizontalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

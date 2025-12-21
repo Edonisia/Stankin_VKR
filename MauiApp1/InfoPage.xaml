@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.InfoPage">
+
+    <ContentPage.Content>
+        <VerticalStackLayout Spacing="20" Padding="30">
+            <Label Text="Это тестовая страница!"
+                   FontSize="32"
+                   HorizontalOptions="Center" />
+
+            <Button Text="Вернуться назад"
+                    Clicked="OnBackButtonClicked"
+                    HorizontalOptions="Center"
+                    WidthRequest="200" />
+        </VerticalStackLayout>
+    </ContentPage.Content>
+</ContentPage>

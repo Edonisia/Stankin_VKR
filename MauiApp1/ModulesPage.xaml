@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.ModulesPage">
+
+    <ContentPage.Content>
+        <VerticalStackLayout Spacing="20" Padding="30">
+            <Label Text="Модули"
+                   FontSize="32"
+                   HorizontalOptions="Center" />
+
+            <!-- Grid с кнопками модулей -->
+            <Grid RowDefinitions="Auto, Auto, Auto" 
+                  ColumnDefinitions="*, *" 
+                  RowSpacing="15" 
+                  ColumnSpacing="15"
+                  HorizontalOptions="FillAndExpand"
+                  VerticalOptions="CenterAndExpand">
+
+                <!-- Модуль 1 -->
+                <Button Text="Модуль 1"
+                        Grid.Row="0"
+                        Grid.Column="0"
+                        HeightRequest="80"
+                        FontSize="16"
+                        Clicked="OnModule1Clicked" />
+
+                <!-- Модуль 2 -->
+                <Button Text="Модуль 2"
+                        Grid.Row="0"
+                        Grid.Column="1"
+                        HeightRequest="80"
+                        FontSize="16"
+                        Clicked="OnModule2Clicked" />
+
+                <!-- Модуль 3 -->
+                <Button Text="Модуль 3"
+                        Grid.Row="1"
+                        Grid.Column="0"
+                        HeightRequest="80"
+                        FontSize="16"
+                        Clicked="OnModule3Clicked" />
+
+                <!-- Модуль 4 -->
+                <Button Text="Модуль 4"
+                        Grid.Row="1"
+                        Grid.Column="1"
+                        HeightRequest="80"
+                        FontSize="16"
+                        Clicked="OnModule4Clicked" />
+
+                <!-- Модуль 5 -->
+                <Button Text="Модуль 5"
+                        Grid.Row="2"
+                        Grid.Column="0"
+                        HeightRequest="80"
+                        FontSize="16"
+                        Clicked="OnModule5Clicked" />
+
+                <!-- Модуль 6 -->
+                <Button Text="Модуль 6"
+                        Grid.Row="2"
+                        Grid.Column="1"
+                        HeightRequest="80"
+                        FontSize="16"
+                        Clicked="OnModule6Clicked" />
+            </Grid>
+
+            <Button Text="Вернуться назад"
+                    Clicked="OnBackButtonClicked"
+                    HorizontalOptions="Center"
+                    WidthRequest="200"
+                    Margin="0,20,0,0" />
+        </VerticalStackLayout>
+    </ContentPage.Content>
+</ContentPage>

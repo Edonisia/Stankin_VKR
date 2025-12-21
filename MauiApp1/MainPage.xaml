@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.MainPage">
+
+    <Grid RowDefinitions="200, 60, *"
+          ColumnDefinitions="*"
+          Padding="10"
+          RowSpacing="10">
+
+        <Image Grid.ColumnSpan="1"
+               Source="logo.png"
+               Aspect="AspectFit"/>
+
+        <Label Grid.ColumnSpan="1"
+               Text="Изучение HTTP-протокола"
+               Style="{StaticResource Headline}"
+               FontAttributes="Bold"
+               SemanticProperties.HeadingLevel="Level1"
+               Grid.Row="1"
+               VerticalOptions="End"/>
+
+        <Grid Grid.Row="2"
+              ColumnDefinitions="*, *, *"
+              ColumnSpacing="20"
+              HorizontalOptions="Center"
+              VerticalOptions="Center"
+              Margin="0,-50,0,0">
+
+            <!-- Левая кнопка -->
+            <Button Grid.Column="0"
+                    Text="Информация"
+                    FontAttributes="Bold"
+                    HeightRequest="60"
+                    WidthRequest="120"
+                    FontSize="14"
+                    x:Name="InfoButton"
+                    Clicked="OnInfoButtonClicked"/>
+
+            <!-- Центральная кнопка -->
+            <Button Grid.Column="1"
+                    FontAttributes="Bold"
+                    Text="Старт"
+                    HeightRequest="80"
+                    WidthRequest="200"
+                    FontSize="25"
+                    x:Name="StartButton"
+                    Clicked="OnStartButtonClicked"/>
+
+            <!-- Правая кнопка -->
+            <Button Grid.Column="2"
+                    Text="Настройки"
+                    FontAttributes="Bold"
+                    HeightRequest="60"
+                    WidthRequest="120"
+                    FontSize="14"
+                    x:Name="SettingsButton"
+                    Clicked="OnSettingsButtonClicked"/>
+        </Grid>
+    </Grid>
+
+</ContentPage>
